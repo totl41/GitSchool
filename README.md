@@ -12,3 +12,11 @@
 2. KeePassHttp - для подключение различных клиентов, например интернет браузера
 3. KeeAgent - для раздачи SSH ключа
 4. KeePassHelpe - для взаимодействия с интернет браузером, как плагин для Яндекса
+
+## ВИДЕО 003 Игнор, атомарные коммиты, индекс
+Прежде чем индексировать изменения отдельные файлы или каталоги можнр добавить в gitignor просто вызва на них контестное меню
+
+<img width="910" height="801" alt="image" src="https://github.com/user-attachments/assets/9b85ae26-4bc3-4ecc-b6dd-de36a7dc3062" />
+
+Коммитим, только часть изменений из одного файла
+<img width="1714" height="798" alt="image" src="https://github.com/user-attachments/assets/fe50ab26-cde5-4edb-9a6a-d489dffff8dc" />
